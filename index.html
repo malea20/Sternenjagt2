@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sternenjagd Ultra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Sternenjagd Ultra ⭐</h1>
+
+  <div id="anzeige">
+    <div class="box">Punkte: <span id="punkte">0</span></div>
+    <div class="box">Leben: <span id="leben">3</span></div>
+    <div class="box">Level: <span id="level">1</span></div>
+    <div class="box">Combo: <span id="combo">0</span></div>
+    <div class="box">Highscore: <span id="highscore">0</span></div>
+  </div>
+
+  <div id="leisteAussen">
+    <div id="leisteInnen"></div>
+  </div>
+
+  <div id="spiel">
+    <div id="spieler">🚀</div>
+
+    <div id="start" class="screen">
+      <h2>Bereit für die Sternenjagd?</h2>
+      <p class="klein">
+        Sammle Sterne und weiche Bomben aus.<br>
+        🌟 Goldstern gibt mehr Punkte. 🛡️ Schild schützt dich einmal. ❤️ gibt ein Leben.
+      </p>
+      <p class="klein">
+        Steuerung: WASD, Pfeiltasten, Buttons oder Rakete mit Maus/Finger ziehen.
+      </p>
+      <button onclick="startSpiel()">Spiel starten</button>
+    </div>
+
+    <div id="ende" class="screen">
+      <h2 id="endeTitel">Spiel vorbei</h2>
+      <p>Deine Punkte: <span id="endpunkte">0</span></p>
+      <p>Highscore: <span id="endhighscore">0</span></p>
+      <button onclick="neuStarten()">Noch einmal spielen</button>
+    </div>
+  </div>
+
+  <div id="steuerung">
+    <div></div>
+    <button id="hoch">⬆️</button>
+    <div></div>
+    <button id="links">⬅️</button>
+    <button onclick="pauseWeiter()">⏸️</button>
+    <button id="rechts">➡️</button>
+    <div></div>
+    <button id="runter">⬇️</button>
+    <div></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
